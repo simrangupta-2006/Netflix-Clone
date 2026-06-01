@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <script src="index.js"></script>
+
+<header>
+    <nav class="navbar">
+        <div class="navbar_netflix">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Netflix-Logo.png"
+                 class="netflix_logo" alt="logo">
+        </div>
+
+        <div class="navbar_nav_items">
+
+            <input type="text" id="searchInput" class="search" placeholder="Search movies...">
+            <div class="dropdown_container">
+                <i class="fa-solid fa-globe"></i>
+                <select class="language-drop_down">
+                    <option>English</option>
+                    <option>Hindi</option>
+                </select>
+            </div>
+
+            <button class="signin_button">Sign In</button>
+
+        </div>
+
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="hero_bg_image_container">
+        <img src="https://raw.githubusercontent.com/thatanjan/netflix-clone-yt/youtube/media/banner.jpg"
+             class="hero_bg_image">
+    </div>
+
+    <div class="hero_bg_overlay"></div>
+
+    <div class="hero_card">
+        <h1>Unlimited movies, TV shows, and endless entertainment all in one place.</h1>
+
+        <h3>Stream anytime, anywhere. Cancel whenever you want — complete freedom for your entertainment.</h3>
+
+        <div class="hero_form">
+            <input type="email" placeholder="Email address">
+            <button class="get-started-button">Get Started</button>
+        </div>
+    </div>
+
+</section>
+
+<!-- CARD 1 -->
+<section class="card">
+
+    <div class="text">
+        <h1>Enjoy your favorite content on your TV</h1>
+        <p>
+            Watch movies, web series, and shows on smart TVs, PlayStation, Xbox,
+            Chromecast, Apple TV, Blu-ray players, and many more devices with a smooth experience.
+        </p>
+    </div>
+
+    <div class="media">
+        <img src="https://raw.githubusercontent.com/thatanjan/netflix-clone-yt/youtube/media/tv.png">
+
+        <video autoplay loop muted>
+            <source src="video1.mp4">
+        </video>
+    </div>
+
+</section>
+
+<!-- CARD 2 -->
+<section class="card reverse">
+
+    <div class="media">
+        <img src="https://raw.githubusercontent.com/thatanjan/netflix-clone-yt/youtube/media/mobile.jpg">
+    </div>
+
+    <div class="text">
+        <h1>Download your shows and watch offline anytime</h1>
+        <p>
+            Save your favorite movies and series easily so you can enjoy them even without internet —
+            perfect for travel and uninterrupted entertainment anywhere.
+        </p>
+    </div>
+
+</section>
+
+<!-- CARD 3 -->
+<section class="card">
+
+    <div class="text">
+        <h1>Watch everywhere, on any device you love</h1>
+        <p>
+            Enjoy unlimited streaming of movies and TV shows on your phone, tablet, laptop,
+            and TV — without any extra cost or restrictions.
+        </p>
+    </div>
+
+    <div class="media">
+        <img src="https://raw.githubusercontent.com/thatanjan/netflix-clone-yt/youtube/media/tv.png">
+
+        <video autoplay loop muted>
+            <source src="video2.mp4">
+        </video>
+    </div>
+
+</section>
+
+</main>
+<section class="trending">
+    <h2>Trending movies</h2>
+
+    <div class="trending-row">
+
+        <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BNzdkNjAxNWMtNWY3My00NTI1LTg2YWQtOGI3MDA0NzdhMjEyXkEyXkFqcGc@._V1_.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BYjdhNmE4MTItYjZlYi00MjQ2LTliOGMtN2ViMzU0M2M3ODMyXkEyXkFqcGc@._V1_.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://english.cdn.zeenews.com/sites/default/files/2026/05/30/1949398-home.png" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202512/the-most-anticipated-hindi-films-of-2026-274050958-16x9_0.png?VersionId=v9leUw8FR2vW8RNc76jT3pjC9TiSKV7w" alt="">
+        </div>
+        <div class="movie-card">
+            <img src="https://images.lifestyleasia.com/wp-content/uploads/sites/7/2025/11/24155019/bhoot-560x560.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src=https://m.media-amazon.com/images/M/MV5BMTk4ZTc1ZjAtOThkNS00NmZkLTkwNTQtZTI2ZDhiOWY4ZjAzXkEyXkFqcGc@._V1_.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BNDQ3MGU0MTItZDM2Mi00YjM4LTgyODAtZDU0NjRiYjJjNzRjXkEyXkFqcGc@._V1_.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://cdn.bollywoodmdb.com/fit-in/movies/largethumb/450x467/2026/krishnavataram-part-1-the-heart-hridayam/poster.jpg" alt="">
+        </div>
+        <div class="movie-card">
+            <img src="https://media5.bollywoodhungama.in/wp-content/uploads/2024/08/Rann-306x393.jpg" alt="">
+        </div>
+        <div class="movie-card">
+            <img src="https://cdn1.wionews.com/prod/wion/images/2025/20251231/image-1767160241830.png" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008/et00484700-nstldwkesv-portrait.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BZjA0ZmJiODgtNjdkNC00NTBlLWFlOTMtMmU5NmUwMzAzMjc0XkEyXkFqcGc@._V1_.jpg" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://cdn.bollywoodmdb.com/fit-in/movies/largethumb/450x467/2026/ek-din/poster.jpg" alt="">
+        </div>
+
+    </div>
+</section>
+<section class="trending">
+    <h2>K-drama</h2>
+
+    <div class="trending-row">
+
+        <div class="movie-card">
+            <img src="data:image/jpeg;base64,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" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/best-netflix-k-dramas-king-the-land-64a82fbfe99a6.jpg?crop=0.565xw:1.00xh;0.218xw,0&resize=1200:*" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://dnm.nflximg.net/api/v6/BvVbc2Wxr2w6QuoANoSpJKEIWjQ/AAAAQa_C93S3PYJxLtXfCfa0eoC8CkB5wXh2-n9lwIds8B8Nh3n2wnswjH6WJWlpu-zhTnNF2Eme_vleew6CF50nWxYRyc8LM5YZWNvwnM-BPCe29J2sxBQrOWFsUR4Z_KJJ8D0OWc6hUwW6Iy3xSg.jpg?r=dd4" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://i.ytimg.com/vi/soxrLbaOQSc/maxresdefault.jpg" alt="">
+        </div>
+        <div class="movie-card">
+            <img src="https://hips.hearstapps.com/hmg-prod/images/screen-shot-2021-01-20-at-5-25-42-pm-1611181569.png?crop=0.9814323607427056xw:1xh;center,top" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://st1.bollywoodlife.com/wp-content/uploads/2023/08/Kdrama-high-school-romance1.png?impolicy=Medium_Widthonly&w=400&h=711" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGOnTout8HUwL2kwQnf8yvc4GFw0qIEmlC0A&s" alt="">
+        </div>
+
+        <div class="movie-card">
+            <img src="https://occ-0-8407-116.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABQwrwezcSM5geqNYZrFw3PyiFW13EHMSL4Mmz3ZtqiJlWjLBszWUpogTTUkbn1MF5QkKLDaBlb9wo3CFH1oUJlEUaCJRGcCgPK6juLN5oacB8m5a5auGrFvF5Z9UcVHieGPzcg.jpg?r=c7b" alt="">
+        </div>
+        <div class="movie-card">
+            <img src="https://images.ctfassets.net/4cd45et68cgf/zTKXDDGcBPo5zs3TlCeoP/b4547335b8d052382dde9f29e150b9f3/en_US_IWCK_Main_KA_Vertical_RGB_Predate.jpg" alt="">
+        </div>
+        <div class="movie-card">
+            <img src="https://i0.wp.com/darklongbox.com/wp-content/uploads/2026/01/Best-South-Korean-Horror-Movies21.jpeg?resize=616%2C859&ssl=1" alt="">
+        </div>
+
+        
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <p>Questions? Call 000-800-040-1843</p>
+
+    <div class="footer-columns">
+
+        <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Speed Test</a></li>
+        </ul>
+
+        <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Legal Notices</a></li>
+        </ul>
+
+        <ul>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Ways to Watch</a></li>
+            <li><a href="#">Corporate Information</a></li>
+            <li><a href="#">Only on Netflix</a></li>
+        </ul>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

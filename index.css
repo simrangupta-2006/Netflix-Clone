@@ -1,0 +1,382 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    z-index: 10;
+}
+.search {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    margin-left: 15px;
+}
+
+.netflix_logo{
+    width: 120px;
+}
+
+.navbar_nav_items{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.dropdown_container{
+    border: 1px solid white;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.language-drop_down{
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+}
+
+.signin_button{
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.signin_button:hover{
+    background: #ec6c726b;
+}
+
+
+.hero{
+    position: relative;
+    height: 100vh;
+}
+
+.hero_bg_image_container{
+    width: 100%;
+    height: 100%;
+}
+
+.hero_bg_image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero_bg_overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero_card{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero_card h1{
+    font-size: 3rem;
+}
+
+.hero_card h3{
+    margin-top: 10px;
+    font-size: 1.5rem;
+}
+
+.hero_form{
+    margin-top: 20px;
+}
+.hero_form :hover{
+    color: #999;
+}
+
+.hero_form input{
+    padding: 15px;
+    width: 300px;
+}
+
+.hero_form button{
+    padding: 15px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+
+.card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    border-top: 8px solid #222;
+}
+
+.card.reverse{
+    flex-direction: row-reverse;
+}
+
+.text{
+    width: 50%;
+}
+
+.text h1{
+    font-size: 3rem;
+}
+
+.text p{
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+
+.media{
+    position: relative;
+    width: 500px;
+    height: 350px;   /* IMPORTANT FIX */
+}
+
+.media img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.media video{
+    position: absolute;
+    top: 18%;
+    left: 13%;
+    width: 74%;
+    height: 64%;
+    object-fit: cover;
+    z-index: 1;
+}
+.movie-card {
+    transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: scale(1.08);
+    cursor: pointer;
+}
+
+
+.footer{
+    border-top: 8px solid #222;
+    padding: 50px 10%;
+    color: #999;
+}
+
+.footer p{
+    margin-bottom: 20px;
+}
+
+.footer a{
+    color: #999;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
+
+.footer-columns{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.footer-columns ul{
+    list-style: none;
+}
+
+.footer-columns li{
+    margin-bottom: 10px;
+}
+.get-started-button:hover{
+    background: #ec6c726b;
+}
+.trending {
+    padding: 40px;
+    color: white;
+}
+
+.trending h2 {
+    margin-bottom: 20px;
+}
+
+.trending-row {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+/* movie card fix size */
+.movie-card {
+    min-width: 160px;
+    max-width: 160px;
+    flex: 0 0 auto;
+    cursor: pointer;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 230px;          
+    object-fit: cover;      
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+/* hover effect */
+.movie-card img:hover {
+    transform: scale(1.08);
+}
+
+.movie-card p {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px){
+
+    .navbar{
+        padding: 15px;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .navbar_nav_items{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .search{
+        width: 220px;
+        margin-left: 0;
+    }
+
+    .hero{
+        height: 90vh;
+    }
+
+    .hero_card{
+        width: 90%;
+        top: 50%;
+    }
+
+    .hero_card h1{
+        font-size: 1.8rem;
+    }
+
+    .hero_card h3{
+        font-size: 1rem;
+    }
+
+    .hero_form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero_form input,
+    .hero_form button{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .card,
+    .card.reverse{
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .text{
+        width: 100%;
+    }
+
+    .text h1{
+        font-size: 2rem;
+    }
+
+    .text p{
+        font-size: 1rem;
+    }
+
+    /* VIDEO FIX */
+
+    .media{
+        position: relative;
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .media img{
+        width: 100%;
+        height: auto;
+        display: block;
+        position: relative;
+        z-index: 2;
+    }
+
+    .media video{
+        position: absolute;
+        top: 20%;
+        left: 13%;
+        width: 74%;
+        height: 55%;
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    .trending{
+        padding: 20px;
+    }
+
+    .movie-card{
+        min-width: 120px;
+        max-width: 120px;
+    }
+
+    .movie-card img{
+        height: 180px;
+    }
+
+    .footer{
+        padding: 30px 20px;
+    }
+
+    .footer-columns{
+        grid-template-columns: 1fr;
+    }
+}
+
